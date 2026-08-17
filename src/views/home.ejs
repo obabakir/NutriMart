@@ -1,0 +1,66 @@
+<%- include('includes/header') %>
+
+<link rel="stylesheet" type="text/css" href="/css/home.css" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.js"></script>
+
+<body>
+  <div class="home-container">
+   <div class="navigation-menu">
+    <ul class="nav justify-content-center">
+
+      <li class="nav-item">
+        <a class="nav-link active" href="/admin">
+          Home
+        </a>
+      </li>
+
+      <% if(!member) { %>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/admin/signup">
+            Signup
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/admin/login">
+            Login
+          </a>
+        </li>
+
+      <% } else { %>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/admin/product/all">
+            Menu
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/admin/user/all">
+            Users
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            href="/admin/logout"
+            onclick="return confirm('Do you want to logout?')"
+          >
+            Logout
+          </a>
+        </li>
+
+      <% } %>
+
+    </ul>
+  </div>
+<div class="animation-frame">
+  <canvas id="canvas"></canvas>
+</div>
+
+  <script type="text/javascript" src="/js/home.js"></script>
+</body>
+
+<%- include('includes/footer') %>

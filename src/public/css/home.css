@@ -1,0 +1,229 @@
+/* =========================================
+   NUTRIMART HOME / SHOWCASE
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* =========================================
+   COLOR SYSTEM
+========================================= */
+
+:root {
+  --bg: #0b0f0e;
+  --surface: rgba(15, 22, 20, 0.72);
+  --green: #a5ea9b;
+  --green-dark: #69b578;
+  --white: #ffffff;
+  --muted: rgba(255, 255, 255, 0.65);
+  --border: rgba(255, 255, 255, 0.14);
+  --shadow-green: 0 8px 30px rgba(165, 234, 155, 0.25);
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.home-container {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 50% 40%,
+      rgba(165, 234, 155, 0.06),
+      transparent 45%
+    ),
+    #0b0f0e;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navigation-menu {
+  position: absolute;
+  top: 25px;
+  left: 50%;
+  z-index: 10000;
+  font-family: monospace;
+  transform: translateX(-50%);
+}
+
+/* Navigation list */
+
+.navigation-menu .nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  padding: 0;
+  margin: 0;
+}
+
+/* =========================================
+   LARGE NAVIGATION BUTTONS
+========================================= */
+
+.navigation-menu .nav-link {
+  position: relative;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 220px;
+  min-height: 80px;
+  padding: 20px 40px;
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  font-family: monospace;
+  font-size: 28px;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+/* =========================================
+   HOVER
+========================================= */
+
+.navigation-menu .nav-link:hover {
+  border-color: var(--green);
+  color: #071007;
+  background: var(--green);
+  box-shadow: 0 10px 35px rgba(165, 234, 155, 0.4);
+  transform: translateY(-5px);
+}
+
+/* =========================================
+   ACTIVE HOME BUTTON
+========================================= */
+
+.navigation-menu .nav-link.active {
+  border-color: var(--green);
+  color: #071007;
+  background: var(--green);
+  box-shadow: 0 5px 20px rgba(165, 234, 155, 0.25);
+}
+
+/* =========================================
+   ACTIVE HOVER
+========================================= */
+
+.navigation-menu .nav-link.active:hover {
+  box-shadow: 0 12px 40px rgba(165, 234, 155, 0.5);
+  transform: translateY(-5px);
+}
+
+/* =========================================
+   CLICK EFFECT
+========================================= */
+
+.navigation-menu .nav-link:active {
+  box-shadow: 0 3px 10px rgba(165, 234, 155, 0.2);
+  transform: translateY(0) scale(0.96);
+}
+
+/* =========================================
+   DISABLED
+========================================= */
+
+.navigation-menu .nav-link.disabled {
+  color: rgba(255, 255, 255, 0.3);
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   WEBGL ANIMATION
+========================================= */
+
+.animation-frame {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  height: 100vh;
+  background: #111;
+}
+
+/* Canvas */
+
+#canvas {
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  inset: 0;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1200px) {
+  .navigation-menu .nav {
+    gap: 15px;
+  }
+
+  .navigation-menu .nav-link {
+    min-width: 170px;
+    min-height: 65px;
+    padding: 15px 25px;
+    font-size: 22px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .navigation-menu {
+    top: 15px;
+    width: 100%;
+  }
+
+  .navigation-menu .nav {
+    gap: 8px;
+    padding: 0 10px;
+  }
+
+  .navigation-menu .nav-link {
+    min-width: auto;
+    min-height: auto;
+    padding: 10px 14px;
+    border-radius: 12px;
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+  .navigation-menu .nav {
+    gap: 5px;
+  }
+
+  .navigation-menu .nav-link {
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-size: 12px;
+  }
+}

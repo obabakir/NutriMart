@@ -1,0 +1,650 @@
+.products-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: auto;
+  height: auto;
+  min-height: 100%;
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(100, 144, 93, 0.35),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 80% 75%,
+      rgba(88, 161, 165, 0.25),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #92a095, #a8c3ae, #4fa1a1, #968d7b);
+  background-size: 200% 200%;
+  animation: signupBackground 15s ease infinite;
+}
+
+@keyframes signupBackground {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.products-container a {
+  text-decoration: none;
+  color: #000000;
+}
+
+.products-container .nav-item a {
+  /* button */
+  display: inline-block;
+  padding: 10px 22px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 12px;
+  margin: 5px;
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(8px);
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+
+.products-container .nav-item a:hover {
+  border-color: rgba(255, 255, 255, 0.6);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.28);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
+  transform: translateY(-3px);
+}
+
+.products-container .nav-item a.disabled {
+  color: #898071;
+}
+
+/* ==== */
+
+.products-container .restaurant-menu-frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  padding-bottom: 80px;
+}
+
+.products-container .restaurant-menu-frame .board {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 1320px;
+  height: auto;
+  margin-top: 50px;
+}
+
+.products-container .board .dishes-table {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  margin-top: 30px;
+}
+
+.products-container .restaurant-menu-frame table {
+  overflow: hidden;
+  border-radius: 12px;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+/* ozgarish=== */
+
+.products-container .board .dish-container {
+  position: relative;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+.products-container .new-dish-txt {
+  font-family: "Source Serif Pro";
+  font-size: 30px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 25px;
+  color: #ffffff;
+}
+
+/* ====== */
+
+.products-container .long-input {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  margin-top: 25px;
+}
+
+.products-container .long-input label {
+  font-family: "Source Serif Pro";
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 25px;
+  color: #ffffff;
+}
+
+.products-container .long-input input {
+  position: relative;
+  width: 100%;
+  height: 54px;
+  padding-left: 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px;
+  color: #4f547b;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.products-container .long-input textarea {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  padding: 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px;
+  color: #4f547b;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.products-container .half-input select {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 55px;
+  padding: 0px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px;
+  color: #4f547b;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.products-container select:focus {
+  width: auto;
+  min-width: 100%;
+}
+
+.products-container .long-input select {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 55px;
+  padding: 0px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px;
+  color: #4f547b;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* ==== */
+/* => */
+
+.products-container .dish-container .half-input-frame {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  height: auto;
+  margin-top: 25px;
+}
+
+.products-container .half-input-frame .half-input {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 49%;
+  height: auto;
+}
+
+.products-container .half-input label {
+  font-family: "Source Serif Pro";
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 25px;
+  color: #ffffff;
+}
+
+.products-container .half-input input {
+  position: relative;
+  width: 100%;
+  height: 54px;
+  padding-left: 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.products-container .media-frame {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  height: 250px;
+  margin-top: 10px;
+}
+
+.products-container .media-frame .upload-img-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 19%;
+  height: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.products-container .upload-img-box img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+
+.products-container .img-frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.products-container .img-frame label {
+  margin-top: 30px;
+  font-family: "Source Serif Pro";
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 25px;
+  color: #ffffff;
+}
+
+.products-container #file {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+  background: grey;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.products-container .operation-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.products-container .spec-select {
+  position: relative;
+  height: 27px;
+  padding: 0px 7px;
+  border: 1px solid #dddddd;
+  border-radius: 8px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px;
+  color: #4f547b;
+  background: #ffffff;
+}
+
+.products-container table td,
+table th {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.products-container .slider.round {
+  border-radius: 34px;
+}
+
+.products-container .slider.round:before {
+  border-radius: 50%;
+}
+
+.products-container .btn-danger-update:hover {
+  color: #ffffff;
+  background-color: #c82333;
+  cursor: pointer;
+}
+
+/* ozgarish=== */
+
+.products-container .board .dish-container-update {
+  position: relative;
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+}
+
+.products-container .new-dish-txt-update {
+  font-family: "Source Serif Pro";
+  font-size: 30px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 25px;
+  color: #ffffff;
+}
+
+/* ====== */
+
+.products-container .long-input-update {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: auto;
+  margin-top: 25px;
+}
+
+/*hey careful */
+
+.products-container .long-input-update label {
+  font-family: "Source Serif Pro";
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 25px;
+  color: #ffffff;
+}
+
+.products-container .long-input-update input {
+  position: relative;
+  width: 100%;
+  height: 54px;
+  padding-left: 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px;
+  color: #4f547b;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.products-container .long-input-update textarea {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  padding: 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px;
+  color: #4f547b;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.products-container .half-input-update select {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 55px;
+  padding: 0px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px;
+  color: #4f547b;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.products-container select:focus {
+  width: auto;
+  min-width: 100%;
+}
+
+.products-container .long-input-update select {
+  position: relative;
+  display: flex;
+  width: 100%;
+  height: 55px;
+  padding: 0px 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 26px;
+  color: #4f547b;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* ==== */
+/* => */
+
+.products-container .dish-container-update .half-input-frame-update {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  height: auto;
+  margin-top: 25px;
+}
+
+.products-container .half-input-frame-update .half-input-update {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 49%;
+  height: auto;
+}
+
+.products-container .half-input-update label {
+  font-family: "Source Serif Pro";
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 25px;
+  color: #ffffff;
+}
+
+.products-container .half-input-update input {
+  position: relative;
+  width: 100%;
+  height: 54px;
+  padding-left: 20px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 10px;
+  background: #f7f7f7;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* ===== */
+
+.products-container .img-frame-updating {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.products-container .img-frame-updating label {
+  margin-top: 30px;
+  font-family: "Source Serif Pro";
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 25px;
+  color: #ffffff;
+}
+
+/* ===== */
+
+.products-container .media-frame-updating {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  height: 250px;
+  margin-top: 10px;
+}
+
+.products-container .media-frame-updating .upload-img-box-update {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  justify-content: center;
+  align-items: center;
+  width: 19%;
+  height: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.products-container .media-frame-updating .upload-img-box-update img {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* shuuuuu */
+/* .products-container #file {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+  background: grey;
+  opacity: 0;
+  cursor: pointer;
+} */
+
+.products-container [id^="file-update-"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.products-container .operation-buttons-update {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.products-container .btn-danger-update {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  color: #ffffff;
+  background: #dc3545;
+  cursor: pointer;
+}
+
+.products-container .btn-primary-update {
+  padding: 10px 25px;
+  border: none;
+  border-radius: 5px;
+  font-family: "GT Walsheim Pro";
+  font-size: 15px;
+  font-weight: 400;
+  color: #ffffff;
+  background: green;
+  cursor: pointer;
+}

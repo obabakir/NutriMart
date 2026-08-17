@@ -1,0 +1,407 @@
+/* =========================================
+   NUTRIMART SIGNUP PAGE
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.signup-container {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(165, 234, 155, 0.35),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 80% 75%,
+      rgba(101, 191, 196, 0.25),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #dcefe0, #edf7ef, #d8eeee, #f3eee5);
+  background-size: 200% 200%;
+  animation: signupBackground 15s ease infinite;
+}
+
+/* =========================================
+   LINKS
+========================================= */
+
+.signup-container a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* =========================================
+   SIGNUP CARD
+========================================= */
+
+.signup-container .signup-frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 520px;
+  min-height: 500px;
+  padding: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow:
+    0 25px 70px rgba(40, 70, 50, 0.18),
+    0 0 40px rgba(165, 234, 155, 0.16);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  animation: signupCard 0.7s ease;
+}
+
+/* =========================================
+   INPUT FRAME
+========================================= */
+
+.signup-container .signup-frame .sign-input-frame {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  width: 100%;
+  height: auto;
+}
+
+/* =========================================
+   INPUT COLUMN
+========================================= */
+
+.signup-container .sign-input-frame .sign-up-frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  height: auto;
+  margin-top: 18px;
+}
+
+/* =========================================
+   LABEL
+========================================= */
+
+.signup-container .sign-up-frame label {
+  margin-bottom: 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 20px;
+  color: #26352c;
+}
+
+/* =========================================
+   INPUT
+========================================= */
+
+.signup-container .sign-up-frame input {
+  position: relative;
+  width: 100%;
+  height: 60px;
+  padding: 0 18px;
+  border: 1px solid #d6e1d8;
+  border-radius: 12px;
+  margin-top: 9px;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  color: #17231d;
+  background: rgba(247, 250, 247, 0.95);
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease,
+    transform 0.25s ease;
+  outline: none;
+}
+
+/* =========================================
+   INPUT FOCUS
+========================================= */
+
+.signup-container .sign-up-frame input:focus {
+  border-color: #69b578;
+  background: #ffffff;
+  box-shadow:
+    0 0 0 4px rgba(105, 181, 120, 0.12),
+    0 8px 20px rgba(105, 181, 120, 0.08);
+  transform: translateY(-1px);
+}
+
+/* =========================================
+   MEDIA / IMAGE SECTION
+========================================= */
+
+.signup-container .media-frame {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  height: 250px;
+  margin-top: 20px;
+}
+
+/* =========================================
+   IMAGE FRAME
+========================================= */
+
+.signup-container .media-frame .upload-img-frame {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  width: 275px;
+  height: 93%;
+  border: 1px solid #dce5de;
+  border-radius: 15px;
+  background: #f4f7f4;
+}
+
+/* =========================================
+   DELETE IMAGE
+========================================= */
+
+.signup-container .upload-img-frame .delete-img {
+  position: absolute;
+  top: 5%;
+  right: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 37px;
+  height: 37px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.signup-container .upload-img-frame .delete-img:hover {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+  transform: scale(1.08);
+}
+
+/* =========================================
+   UPLOAD CONTAINER
+========================================= */
+
+.signup-container .media-frame .upload-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 75%;
+  height: 100%;
+  margin-left: 30px;
+}
+
+/* =========================================
+   MEDIA TEXT
+========================================= */
+
+.signup-container .media-text {
+  font-family: "GT Walsheim Pro", "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  color: #26352c;
+}
+
+/* =========================================
+   FILE INPUT
+========================================= */
+
+.signup-container .file-box input[type="file"] {
+  position: absolute;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  margin: -1px;
+}
+
+/* =========================================
+   FILE BOX
+========================================= */
+
+.signup-container .file-box {
+  position: relative;
+  display: flex;
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* =========================================
+   FILE NAME
+========================================= */
+
+.signup-container .file-box .upload-name {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: calc(100% - 138px);
+  height: 55px;
+  padding: 0 18px;
+  border: 1px solid #dce5de;
+  border-right: none;
+  border-radius: 10px 0 0 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  color: #66736a;
+  background: #ffffff;
+}
+
+/* =========================================
+   UPLOAD BUTTON
+========================================= */
+
+.signup-container .file-box label {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 138px;
+  height: 55px;
+  border: 1px solid #a5ea9b;
+  border-radius: 0 10px 10px 0;
+  margin-bottom: 0;
+  font-family: "GT Walsheim Pro", "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #071007;
+  background: #a5ea9b;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.signup-container .file-box label:hover {
+  background: #8fe183;
+  box-shadow: 0 8px 22px rgba(105, 181, 120, 0.25);
+  transform: translateY(-2px);
+}
+
+.signup-container .file-box label:active {
+  transform: translateY(0) scale(0.98);
+}
+
+/* =========================================
+   THUMBNAIL DESCRIPTION
+========================================= */
+
+.signup-container .thumbnail-desc {
+  margin-top: 20px;
+  font-family: "GT Walsheim Pro", "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  color: #66736a;
+}
+
+/* =========================================
+   SIGNUP CARD ENTRANCE
+========================================= */
+
+@keyframes signupCard {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =========================================
+   BACKGROUND ANIMATION
+========================================= */
+
+@keyframes signupBackground {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .signup-container {
+    padding: 25px 15px;
+  }
+
+  .signup-container .signup-frame {
+    width: 100%;
+    min-height: auto;
+    padding: 30px 25px;
+    border-radius: 22px;
+  }
+
+  .signup-container .signup-frame .sign-input-frame {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .signup-container .sign-input-frame .sign-up-frame {
+    width: 100%;
+  }
+
+  .signup-container .sign-up-frame input {
+    height: 58px;
+  }
+
+  .signup-container .media-frame {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .signup-container .media-frame .upload-img-frame {
+    width: 100%;
+    height: 220px;
+  }
+
+  .signup-container .media-frame .upload-container {
+    width: 100%;
+    margin-top: 20px;
+    margin-left: 0;
+  }
+}
