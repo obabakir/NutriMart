@@ -5,11 +5,11 @@ $(function () {
     const selectedValue = $(".product-collection").val();
 
     if (selectedValue === "OTHER") {
-      $("#product-collection").hide();
+      $("#half-input-brian").hide();
       $("#product-volume").show();
     } else {
       $("#product-volume").hide();
-      $("#product-collection").show();
+      $("#half-input-brian").show();
     }
   });
 
@@ -29,11 +29,11 @@ $(function () {
     const selectedValue = $(".product-collection-update").val();
 
     if (selectedValue === "OTHER") {
-      $("#product-collection-update").hide();
+      $("#half-input-update-brian").hide();
       $("#product-volume-update").show();
     } else {
       $("#product-volume-update").hide();
-      $("#product-collection-update").show();
+      $("#half-input-update-brian").show();
     }
   });
 
@@ -220,7 +220,7 @@ function previewFileHandlerUpdate(input, order) {
   const validImageType = ["image/jpg", "image/jpeg", "image/png", "image/webp"];
 
   if (!validImageType.includes(file.type)) {
-    alert("Please insert only jpg, jpeg, png, webp");
+    alert("Please insert only jpg, jpeg, png,webp");
     input.value = "";
     return;
   }

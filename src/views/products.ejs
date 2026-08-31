@@ -183,7 +183,8 @@
       />
     </div>
 
-    <div class="half-input-update">
+    <div class="half-input-update"
+    id="half-input-update-brian">
       <label>Product Amount</label>
       <input
         type="number"
@@ -191,6 +192,27 @@
         name="productAmount"
         class="product-amount-update"
       />
+    </div>
+
+     <div
+      class="half-input-update"
+      id="product-volume-update"
+      style="display: none"
+    >
+      <label>Product Volume</label>
+
+      <select
+        class="product-volume-update"
+        name="productVolume"
+      >
+        <option value="250">250</option>
+        <option value="330">330 </option>
+        <option value="500" selected>500 </option>
+        <option value="700">700</option>
+        <option value="1000">1 </option>
+        <option value="1500">1.5 </option>
+        <option value="2000">2 </option>
+      </select>
     </div>
 
   </div>
@@ -231,11 +253,13 @@
         <option value="PIECE">PIECE</option>
         <option value="CAPSULE">CAPSULE</option>
         <option value="TABLET">TABLET</option>
+        <option value="LITER">LITER</option>
+        <option value="MILLILITER">MILLILITER</option>
       </select>
     </div>
 
 
-    <div
+    <!-- <div
       class="half-input-update"
       id="product-volume-update"
       style="display: none"
@@ -246,15 +270,15 @@
         class="product-volume-update"
         name="productVolume"
       >
-        <option value="250">250 ml</option>
-        <option value="330">330 ml</option>
-        <option value="500" selected>500 ml</option>
-        <option value="700">700 ml</option>
-        <option value="1000">1 liter</option>
-        <option value="1500">1.5 liters</option>
-        <option value="2000">2 liters</option>
+        <option value="250">250</option>
+        <option value="330">330 </option>
+        <option value="500" selected>500 </option>
+        <option value="700">700</option>
+        <option value="1000">1 </option>
+        <option value="1500">1.5 </option>
+        <option value="2000">2 </option>
       </select>
-    </div>
+    </div> -->
 
   </div>
 
@@ -429,7 +453,10 @@
                 class="product-price"
               />
             </div>
-            <div class="half-input">
+
+
+            <div class="half-input"
+             id="half-input-brian">
               <label>Product Amount</label>
               <input
                 type="number"
@@ -438,7 +465,23 @@
                 class="product-amount"
               />
             </div>
+               <div class="half-input" 
+            id="product-volume" 
+            style="display: none">
+              <label>Product Volume</label>
+              <select class="product-volume" name="productVolume">
+                <option value="250">250</option>
+    <option value="330">330 </option>
+    <option value="500" selected>500</option>
+    <option value="700">700 </option>
+    <option value="1000">1 </option>
+    <option value="1500">1.5 </option>
+    <option value="2000">2 </option>
+              </select>
+            </div>
           </div>
+
+
           <div class="half-input-frame">
             <div class="half-input">
               <label>Product Type</label>
@@ -459,22 +502,28 @@
                 <option value="PIECE">PIECE</option>
                 <option value="CAPSULE">CAPSULE</option>
                 <option value="TABLET">TABLET</option>
+                 <option value="LITER">LITER</option>
+        <option value="MILLILITER">MILLILITER</option>
               </select>
             </div>
 
-            <div class="half-input" id="product-volume" style="display: none">
+            <!-- <div class="half-input" 
+            id="product-volume" 
+            style="display: none">
               <label>Product Volume</label>
               <select class="product-volume" name="productVolume">
-                <option value="250">250 ml</option>
-    <option value="330">330 ml</option>
-    <option value="500" selected>500 ml</option>
-    <option value="700">700 ml</option>
-    <option value="1000">1 liter</option>
-    <option value="1500">1.5 liters</option>
-    <option value="2000">2 liters</option>
+                <option value="250">250</option>
+    <option value="330">330 </option>
+    <option value="500" selected>500</option>
+    <option value="700">700 </option>
+    <option value="1000">1 </option>
+    <option value="1500">1.5 </option>
+    <option value="2000">2 </option>
               </select>
-            </div>
+            </div> -->
           </div>
+
+
           <div class="long-input">
             <label>Product Description</label>
             <textarea name="productDesc" class="product-desc"></textarea>
