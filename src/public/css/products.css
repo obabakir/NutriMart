@@ -1,39 +1,36 @@
 .products-container {
   position: relative;
-  display: flex;
+  display: flex; /* overflow: hidden; */
   flex-direction: column;
+  justify-content: center;
   align-items: center;
-  width: auto;
-  height: auto;
-  min-height: 100%;
-  background:
-    radial-gradient(
-      circle at 20% 20%,
-      rgba(100, 144, 93, 0.35),
-      transparent 35%
-    ),
-    radial-gradient(
-      circle at 80% 75%,
-      rgba(88, 161, 165, 0.25),
-      transparent 35%
-    ),
-    linear-gradient(135deg, #92a095, #a8c3ae, #4fa1a1, #968d7b);
-  background-size: 200% 200%;
-  animation: signupBackground 15s ease infinite;
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("/img/background-protein2.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  animation: productsBackground 20s ease-in-out infinite alternate;
 }
 
-@keyframes signupBackground {
-  0% {
-    background-position: 0% 50%;
+@keyframes productsBackground {
+  from {
+    background-size: 100% 100%;
   }
 
-  50% {
-    background-position: 100% 50%;
+  to {
+    background-size: 110% 110%;
   }
+}
 
-  100% {
-    background-position: 0% 50%;
-  }
+/* =========================================
+   LINKS
+========================================= */
+
+.products-container .navigation-menu {
+  position: sticky;
+  top: 0;
+  z-index: 10000;
 }
 
 .products-container a {
@@ -41,8 +38,11 @@
   color: #000000;
 }
 
+/* =========================================
+   NAVIGATION BUTTONS
+========================================= */
+
 .products-container .nav-item a {
-  /* button */
   display: inline-block;
   padding: 10px 22px;
   border: 1px solid rgba(255, 255, 255, 0.3);
@@ -50,7 +50,7 @@
   margin: 5px;
   font-size: 22px;
   font-weight: 600;
-  color: #ffffff;
+  color: #514c4c;
   background: rgba(255, 255, 255, 0.12);
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
   backdrop-filter: blur(8px);
@@ -61,17 +61,27 @@
 
 .products-container .nav-item a:hover {
   border-color: rgba(255, 255, 255, 0.6);
-  color: #ffffff;
+  color: #514c4c;
   background: rgba(255, 255, 255, 0.28);
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
   transform: translateY(-3px);
 }
 
+/* Click */
+
+.products-container .nav-item a:active {
+  transform: translateY(0);
+}
+
+/* Disabled */
+
 .products-container .nav-item a.disabled {
   color: #898071;
 }
 
-/* ==== */
+/* =========================================
+   RESTAURANT MENU FRAME
+========================================= */
 
 .products-container .restaurant-menu-frame {
   position: relative;
@@ -83,15 +93,24 @@
   padding-bottom: 80px;
 }
 
+/* =========================================
+   BOARD
+========================================= */
+
 .products-container .restaurant-menu-frame .board {
   position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   width: 1320px;
+  max-width: 95%;
   height: auto;
-  margin-top: 50px;
+  margin-top: 60px;
 }
+
+/* =========================================
+   DISHES TABLE
+========================================= */
 
 .products-container .board .dishes-table {
   position: relative;
@@ -103,6 +122,10 @@
   margin-top: 30px;
 }
 
+/* =========================================
+   TABLE
+========================================= */
+
 .products-container .restaurant-menu-frame table {
   overflow: hidden;
   border-radius: 12px;
@@ -110,7 +133,15 @@
   border-spacing: 0;
 }
 
-/* ozgarish=== */
+.products-container table td,
+.products-container table th {
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* =========================================
+   NEW PRODUCT / DISH CONTAINER
+========================================= */
 
 .products-container .board .dish-container {
   position: relative;
@@ -128,10 +159,12 @@
   font-weight: 400;
   font-style: normal;
   line-height: 25px;
-  color: #ffffff;
+  color: #514c4c;
 }
 
-/* ====== */
+/* =========================================
+   LONG INPUT
+========================================= */
 
 .products-container .long-input {
   position: relative;
@@ -148,7 +181,7 @@
   font-weight: 400;
   font-style: normal;
   line-height: 25px;
-  color: #ffffff;
+  color: #514c4c;
 }
 
 .products-container .long-input input {
@@ -166,7 +199,7 @@
   line-height: 26px;
   color: #4f547b;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
 
 .products-container .long-input textarea {
@@ -184,7 +217,16 @@
   line-height: 26px;
   color: #4f547b;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================================
+   SELECT
+========================================= */
+
+.products-container select:focus {
+  width: auto;
+  min-width: 100%;
 }
 
 .products-container .half-input select {
@@ -192,7 +234,7 @@
   display: flex;
   width: 100%;
   height: 55px;
-  padding: 0px 20px;
+  padding: 0 20px;
   border: none;
   border-radius: 5px;
   margin-top: 10px;
@@ -203,12 +245,7 @@
   line-height: 26px;
   color: #4f547b;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-}
-
-.products-container select:focus {
-  width: auto;
-  min-width: 100%;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
 
 .products-container .long-input select {
@@ -216,7 +253,7 @@
   display: flex;
   width: 100%;
   height: 55px;
-  padding: 0px 20px;
+  padding: 0 20px;
   border: none;
   border-radius: 5px;
   margin-top: 10px;
@@ -227,11 +264,12 @@
   line-height: 26px;
   color: #4f547b;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
 
-/* ==== */
-/* => */
+/* =========================================
+   HALF INPUT FRAME
+========================================= */
 
 .products-container .dish-container .half-input-frame {
   position: relative;
@@ -257,7 +295,7 @@
   font-weight: 400;
   font-style: normal;
   line-height: 25px;
-  color: #ffffff;
+  color: #514c4c;
 }
 
 .products-container .half-input input {
@@ -269,8 +307,33 @@
   border-radius: 5px;
   margin-top: 10px;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
+
+/* =========================================
+   IMAGE FRAME
+========================================= */
+
+.products-container .img-frame {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.products-container .img-frame label {
+  margin-top: 30px;
+  font-family: "Source Serif Pro";
+  font-size: 16px;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 25px;
+  color: #514c4c;
+}
+
+/* =========================================
+   MEDIA FRAME
+========================================= */
 
 .products-container .media-frame {
   position: relative;
@@ -299,29 +362,17 @@
   width: 100%;
   height: 100%;
   border-radius: 10px;
+  object-fit: cover;
 }
 
-.products-container .img-frame {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-}
-
-.products-container .img-frame label {
-  margin-top: 30px;
-  font-family: "Source Serif Pro";
-  font-size: 16px;
-  font-weight: 400;
-  font-style: normal;
-  line-height: 25px;
-  color: #ffffff;
-}
+/* =========================================
+   FILE INPUT
+========================================= */
 
 .products-container #file {
   position: absolute;
-  top: 0px;
-  left: 0px;
+  top: 0;
+  left: 0;
   width: 100%;
   height: 100%;
   border: none;
@@ -331,6 +382,10 @@
   cursor: pointer;
 }
 
+/* =========================================
+   OPERATION BUTTONS
+========================================= */
+
 .products-container .operation-buttons {
   display: flex;
   flex-direction: row;
@@ -339,10 +394,14 @@
   margin-top: 20px;
 }
 
+/* =========================================
+   SPEC SELECT
+========================================= */
+
 .products-container .spec-select {
   position: relative;
   height: 27px;
-  padding: 0px 7px;
+  padding: 0 7px;
   border: 1px solid #dddddd;
   border-radius: 8px;
   font-family: "GT Walsheim Pro";
@@ -354,11 +413,9 @@
   background: #ffffff;
 }
 
-.products-container table td,
-table th {
-  text-align: center;
-  vertical-align: middle;
-}
+/* =========================================
+   SLIDER
+========================================= */
 
 .products-container .slider.round {
   border-radius: 34px;
@@ -368,13 +425,19 @@ table th {
   border-radius: 50%;
 }
 
+/* =========================================
+   DANGER BUTTON
+========================================= */
+
 .products-container .btn-danger-update:hover {
-  color: #ffffff;
+  color: #514c4c;
   background-color: #c82333;
   cursor: pointer;
 }
 
-/* ozgarish=== */
+/* =========================================
+   UPDATE PRODUCT CONTAINER
+========================================= */
 
 .products-container .board .dish-container-update {
   position: relative;
@@ -392,10 +455,12 @@ table th {
   font-weight: 400;
   font-style: normal;
   line-height: 25px;
-  color: #ffffff;
+  color: #514c4c;
 }
 
-/* ====== */
+/* =========================================
+   UPDATE LONG INPUT
+========================================= */
 
 .products-container .long-input-update {
   position: relative;
@@ -406,15 +471,13 @@ table th {
   margin-top: 25px;
 }
 
-/*hey careful */
-
 .products-container .long-input-update label {
   font-family: "Source Serif Pro";
   font-size: 16px;
   font-weight: 400;
   font-style: normal;
   line-height: 25px;
-  color: #ffffff;
+  color: #514c4c;
 }
 
 .products-container .long-input-update input {
@@ -432,7 +495,7 @@ table th {
   line-height: 26px;
   color: #4f547b;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
 
 .products-container .long-input-update textarea {
@@ -450,15 +513,19 @@ table th {
   line-height: 26px;
   color: #4f547b;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
+
+/* =========================================
+   UPDATE SELECT
+========================================= */
 
 .products-container .half-input-update select {
   position: relative;
   display: flex;
   width: 100%;
   height: 55px;
-  padding: 0px 20px;
+  padding: 0 20px;
   border: none;
   border-radius: 5px;
   margin-top: 10px;
@@ -469,12 +536,7 @@ table th {
   line-height: 26px;
   color: #4f547b;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
-}
-
-.products-container select:focus {
-  width: auto;
-  min-width: 100%;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
 
 .products-container .long-input-update select {
@@ -482,7 +544,7 @@ table th {
   display: flex;
   width: 100%;
   height: 55px;
-  padding: 0px 20px;
+  padding: 0 20px;
   border: none;
   border-radius: 5px;
   margin-top: 10px;
@@ -493,11 +555,12 @@ table th {
   line-height: 26px;
   color: #4f547b;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
 
-/* ==== */
-/* => */
+/* =========================================
+   UPDATE HALF INPUT FRAME
+========================================= */
 
 .products-container .dish-container-update .half-input-frame-update {
   position: relative;
@@ -523,7 +586,7 @@ table th {
   font-weight: 400;
   font-style: normal;
   line-height: 25px;
-  color: #ffffff;
+  color: #514c4c;
 }
 
 .products-container .half-input-update input {
@@ -535,10 +598,12 @@ table th {
   border-radius: 5px;
   margin-top: 10px;
   background: #f7f7f7;
-  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
 }
 
-/* ===== */
+/* =========================================
+   UPDATING IMAGE FRAME
+========================================= */
 
 .products-container .img-frame-updating {
   position: relative;
@@ -554,10 +619,12 @@ table th {
   font-weight: 400;
   font-style: normal;
   line-height: 25px;
-  color: #ffffff;
+  color: #514c4c;
 }
 
-/* ===== */
+/* =========================================
+   UPDATING MEDIA FRAME
+========================================= */
 
 .products-container .media-frame-updating {
   position: relative;
@@ -590,19 +657,9 @@ table th {
   object-fit: cover;
 }
 
-/* shuuuuu */
-/* .products-container #file {
-  position: absolute;
-  top: 0px;
-  left: 0px;
-  width: 100%;
-  height: 100%;
-  border: none;
-  border-radius: 10px;
-  background: grey;
-  opacity: 0;
-  cursor: pointer;
-} */
+/* =========================================
+   UPDATE FILE INPUTS
+========================================= */
 
 .products-container [id^="file-update-"] {
   position: absolute;
@@ -616,6 +673,10 @@ table th {
   cursor: pointer;
 }
 
+/* =========================================
+   UPDATE OPERATION BUTTONS
+========================================= */
+
 .products-container .operation-buttons-update {
   display: flex;
   flex-direction: row;
@@ -624,6 +685,10 @@ table th {
   width: 100%;
   margin-top: 20px;
 }
+
+/* =========================================
+   UPDATE DANGER BUTTON
+========================================= */
 
 .products-container .btn-danger-update {
   padding: 10px 25px;
@@ -637,6 +702,10 @@ table th {
   cursor: pointer;
 }
 
+/* =========================================
+   UPDATE PRIMARY BUTTON
+========================================= */
+
 .products-container .btn-primary-update {
   padding: 10px 25px;
   border: none;
@@ -647,4 +716,54 @@ table th {
   color: #ffffff;
   background: green;
   cursor: pointer;
+}
+
+/* =========================================
+   BOX SIZING
+========================================= */
+
+.products-container,
+.products-container * {
+  box-sizing: border-box;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1400px) {
+  .products-container .restaurant-menu-frame .board {
+    width: 95%;
+  }
+}
+
+@media (max-width: 768px) {
+  .products-container .restaurant-menu-frame .board {
+    width: 95%;
+    max-width: 95%;
+  }
+
+  .products-container .dish-container .half-input-frame,
+  .products-container .dish-container-update .half-input-frame-update {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .products-container .half-input-frame .half-input,
+  .products-container .half-input-frame-update .half-input-update {
+    width: 100%;
+  }
+
+  .products-container .media-frame,
+  .products-container .media-frame-updating {
+    flex-wrap: wrap;
+    gap: 10px;
+    height: auto;
+  }
+
+  .products-container .media-frame .upload-img-box,
+  .products-container .media-frame-updating .upload-img-box-update {
+    width: 48%;
+    height: 180px;
+  }
 }

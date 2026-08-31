@@ -11,6 +11,23 @@
   align-items: center;
   width: 100%;
   min-height: 100vh;
+
+  /* Background image */
+  background-image: url("/img/background-protein2.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* .login-container {
+  position: relative;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
   background:
     radial-gradient(
       circle at 20% 20%,
@@ -25,12 +42,10 @@
     linear-gradient(135deg, #dcefe0, #edf7ef, #d8eeee, #f3eee5);
   background-size: 200% 200%;
   animation: loginBackground 15s ease infinite;
-}
-
+} */
 /* =========================================
    LINKS
 ========================================= */
-
 .login-container a {
   text-decoration: none;
   color: #4d8f5b;
@@ -178,7 +193,6 @@
     0 8px 20px rgba(105, 181, 120, 0.08);
   transform: translateY(-1px);
 }
-
 /* =========================================
    PLACEHOLDER
 ========================================= */
@@ -190,103 +204,3 @@
 /* =========================================
    LOGIN BUTTON
 ========================================= */
-
-.login-container .login-frame .login-btn {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  height: 65px;
-  border: none;
-  border-radius: 14px;
-  margin-top: 32px;
-  font-family: "Nunito", sans-serif;
-  font-size: 21px;
-  font-weight: 800;
-  font-style: normal;
-  line-height: 30px;
-  letter-spacing: -0.02em;
-  color: #ffffff;
-  background: #69b578;
-  box-shadow: 0 10px 25px rgba(105, 181, 120, 0.25);
-  transition:
-    background 0.25s ease,
-    transform 0.25s ease,
-    box-shadow 0.25s ease;
-  cursor: pointer;
-}
-
-/* Button hover */
-
-.login-container .login-frame .login-btn:hover {
-  background: #579f66;
-  box-shadow: 0 14px 32px rgba(105, 181, 120, 0.35);
-  transform: translateY(-3px);
-}
-
-/* Button click */
-
-.login-container .login-frame .login-btn:active {
-  transform: translateY(0) scale(0.98);
-}
-
-/* =========================================
-   BACKGROUND ANIMATION
-========================================= */
-
-@keyframes loginBackground {
-  0% {
-    background-position: 0% 50%;
-  }
-
-  50% {
-    background-position: 100% 50%;
-  }
-
-  100% {
-    background-position: 0% 50%;
-  }
-}
-
-/* =========================================
-   CARD ANIMATION
-========================================= */
-
-@keyframes loginCard {
-  from {
-    opacity: 0;
-    transform: translateY(25px) scale(0.97);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-/* =========================================
-   MOBILE
-========================================= */
-
-@media (max-width: 600px) {
-  .login-container .login-frame {
-    width: calc(100% - 30px);
-    min-height: auto;
-    padding: 30px 25px;
-    border-radius: 22px;
-  }
-
-  .login-container .login-top span {
-    font-size: 30px;
-    line-height: 38px;
-  }
-
-  .login-container .login-input-container input {
-    height: 58px;
-  }
-
-  .login-container .login-frame .login-btn {
-    height: 60px;
-  }
-}

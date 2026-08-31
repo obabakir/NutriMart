@@ -195,10 +195,10 @@ function previewFileHandler(input, order) {
 
   const file = $(`.${imgClassName}`).get(0).files[0],
     fileType = file["type"],
-    validImageType = ["image/jpg", "image/jpeg", "image/png"];
+    validImageType = ["image/jpg", "image/jpeg", "image/png", "image/webp"];
 
   if (!validImageType.includes(fileType)) {
-    alert("Please insert only jpg, jpeg and png");
+    alert("Please insert only jpg, jpeg, webp and png");
   } else {
     if (file) {
       const reader = new FileReader();
@@ -217,10 +217,10 @@ function previewFileHandlerUpdate(input, order) {
 
   if (!file) return;
 
-  const validImageType = ["image/jpg", "image/jpeg", "image/png"];
+  const validImageType = ["image/jpg", "image/jpeg", "image/png", "image/webp"];
 
   if (!validImageType.includes(file.type)) {
-    alert("Please insert only jpg, jpeg, png");
+    alert("Please insert only jpg, jpeg, png, webp");
     input.value = "";
     return;
   }

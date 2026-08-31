@@ -1,39 +1,25 @@
 .users-container {
   position: relative;
   display: flex;
-  flex-direction: column;
+  overflow: hidden;
+  flex-direction: column; /* justify-content: center; */
   align-items: center;
-  width: auto;
-  min-width: 100%;
-  height: auto;
-  min-height: 100%;
-  background:
-    radial-gradient(
-      circle at 20% 20%,
-      rgba(100, 144, 93, 0.35),
-      transparent 35%
-    ),
-    radial-gradient(
-      circle at 80% 75%,
-      rgba(88, 161, 165, 0.25),
-      transparent 35%
-    ),
-    linear-gradient(135deg, #92a095, #a8c3ae, #4fa1a1, #968d7b);
-  background-size: 200% 200%;
-  animation: signupBackground 15s ease infinite;
+  width: 100%;
+  min-height: 100vh;
+  background-image: url("/img/background-protein.avif");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  animation: signupBackground 20s ease-in-out infinite alternate;
 }
 
 @keyframes signupBackground {
-  0% {
-    background-position: 0% 50%;
+  from {
+    background-size: 100% 100%;
   }
 
-  50% {
-    background-position: 100% 50%;
-  }
-
-  100% {
-    background-position: 0% 50%;
+  to {
+    background-size: 110% 110%;
   }
 }
 
@@ -43,7 +29,6 @@
 }
 
 .users-container .nav-item a {
-  /* Button */
   display: inline-block;
   padding: 10px 22px;
   border: 1px solid rgba(255, 255, 255, 0.3);
@@ -58,8 +43,6 @@
   transition: all 0.3s ease;
 }
 
-/* Hover */
-
 .users-container .nav-item a:hover {
   border-color: rgba(255, 255, 255, 0.6);
   color: #ffffff;
@@ -67,8 +50,6 @@
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.25);
   transform: translateY(-3px);
 }
-
-/* Click */
 
 .users-container .nav-item a:active {
   transform: translateY(0);
@@ -80,14 +61,12 @@
 
 .users-container .navigation-menu {
   position: absolute;
-  top: 1%;
+  top: 20px;
   z-index: 10000;
   font-family: monospace;
   font-size: 40px;
   color: #efefee;
 }
-
-/* ====== */
 
 .users-container .users-frame {
   position: relative;
@@ -97,6 +76,7 @@
   width: 100%;
   height: auto;
   padding-bottom: 80px;
+  margin-top: 130px;
 }
 
 .users-container .users-frame .board {
@@ -108,6 +88,8 @@
   height: auto;
   margin-top: 100px;
 }
+
+/* ------- */
 
 .users-container .board .dishes-table {
   position: relative;
@@ -135,7 +117,7 @@
   font-weight: 400;
   font-style: normal;
   line-height: 25px;
-  color: #ffffff;
+  color: #3a3434;
 }
 
 .users-container select:focus {
@@ -144,9 +126,9 @@
 }
 
 .users-container .spec-select {
-  position: relative; /* width: 100%; */
+  position: relative;
   height: 27px;
-  padding: 0px 7px;
+  padding: 0 7px;
   border: 1px solid #dddddd;
   border-radius: 8px;
   font-family: "GT Walsheim Pro";
@@ -164,7 +146,7 @@
 }
 
 .users-container table td,
-table th {
+.users-container table th {
   text-align: center;
   vertical-align: middle;
 }
